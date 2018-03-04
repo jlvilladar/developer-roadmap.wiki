@@ -15,3 +15,4 @@ https://hernandgr.wordpress.com/2016/06/13/web-api-en-asp-net-core/
 
 https://bbvaopen4u.com/es/actualidad/api-rest-que-es-y-cuales-son-sus-ventajas-en-el-desarrollo-de-proyectos
 
+https://www.genbetadev.com/formacion/haciendo-una-api-rest-en-1-hora-con-asp-net-web-api-i
