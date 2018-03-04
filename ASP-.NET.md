@@ -9,3 +9,5 @@ https://geeks.ms/etomas/2014/07/08/model-binding-en-asp-net-mvc-y-webapi/
 
 https://geeks.ms/etomas/2017/05/25/asp-net-core-2-razor-pages/#more-1884
 
+https://geeks.ms/etomas/2016/03/17/webapiobjeto-o-httpresonsemessage/
+
