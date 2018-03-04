@@ -4,3 +4,5 @@ Programación en ASP .NET (Manual de estudio).
 
 
 https://code.i-harness.com/es/q/158af3d
+
+https://geeks.ms/etomas/2014/07/08/model-binding-en-asp-net-mvc-y-webapi/
