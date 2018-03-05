@@ -18,3 +18,6 @@ https://bbvaopen4u.com/es/actualidad/api-rest-que-es-y-cuales-son-sus-ventajas-e
 https://www.genbetadev.com/formacion/haciendo-una-api-rest-en-1-hora-con-asp-net-web-api-i
 
 https://docs.microsoft.com/es-es/dotnet/csharp/tutorials/console-webapiclient
+
+http://asiermarques.com/2013/conceptos-sobre-apis-rest/
+
